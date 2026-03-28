@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://dmh4v20f1882u"]
+
+[ext_resource type="Script" path="res://scripts/game/game_manager.gd" id="1_manager"]
+[ext_resource type="PackedScene" uid="uid://c6j2y5y2n0abc" path="res://scenes/character/character.tscn" id="2_char"]
+[ext_resource type="PackedScene" uid="uid://bmxtg7280xpf1" path="res://scenes/board/chess_board.tscn" id="3_board"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_manager")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 0
+
+[node name="CharacterUI" parent="VBox" instance=ExtResource("2_char")]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.33
+
+[node name="ChessBoard" parent="VBox" instance=ExtResource("3_board")]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.67

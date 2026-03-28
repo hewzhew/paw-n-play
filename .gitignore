@@ -1,0 +1,23 @@
+# Godot 4+ specific ignores
+.godot/
+!res://.godot/uid_cache.bin
+*.translation
+
+# Imported translations (automatically generated from CSV files)
+*.csv.import
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Executables & Binaries (Important: Do not commit the Stockfish engine executable)
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Exported games
+export/
+export_presets.cfg
